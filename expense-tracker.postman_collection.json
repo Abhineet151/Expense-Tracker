@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "Expense Tracker API",
+    "_postman_id": "abcd-1234-efgh-5678",
+    "description": "Postman collection for testing Expense Tracker API (No JWT version).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Signup",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"John Doe\",\n  \"email\": \"john@example.com\",\n  \"password\": \"123456\"\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/auth/signup", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","auth","signup"] }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"john@example.com\",\n  \"password\": \"123456\"\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/auth/login", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","auth","login"] }
+      }
+    },
+    {
+      "name": "Create Expense",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Groceries\",\n  \"amount\": 50,\n  \"category\": \"Food\",\n  \"userId\": 1\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/expenses", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","expenses"] }
+      }
+    },
+    {
+      "name": "Get All Expenses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/expenses", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","expenses"] }
+      }
+    },
+    {
+      "name": "Get Expense By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/expenses/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","expenses","1"] }
+      }
+    },
+    {
+      "name": "Update Expense",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Supermarket\",\n  \"amount\": 100,\n  \"category\": \"Food\",\n  \"userId\": 1\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/expenses/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","expenses","1"] }
+      }
+    },
+    {
+      "name": "Delete Expense",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/expenses/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","expenses","1"] }
+      }
+    }
+  ]
+}
